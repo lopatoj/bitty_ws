@@ -1,4 +1,6 @@
 .vscode/
+.venv/
+.zed/
 install/
 build/
 log/
