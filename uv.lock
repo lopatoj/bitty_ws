@@ -1,4 +1,5 @@
 version = 1
+<<<<<<< HEAD
 revision = 3
 requires-python = ">=3.12"
 
@@ -19,11 +20,16 @@ sdist = { url = "https://files.pythonhosted.org/packages/9a/8e/82a0fe20a541c0314
 wheels = [
     { url = "https://files.pythonhosted.org/packages/64/b4/17d4b0b2a2dc85a6df63d1157e028ed19f90d4cd97c36717afef2bc2f395/attrs-26.1.0-py3-none-any.whl", hash = "sha256:c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309", size = 67548, upload-time = "2026-03-19T14:22:23.645Z" },
 ]
+=======
+revision = 5
+requires-python = ">=3.14"
+>>>>>>> dcc815382e866044b1e4f6c52bddf2e8dd0c1d84
 
 [[package]]
 name = "bitty-ws"
 version = "0.1.0"
 source = { virtual = "." }
+<<<<<<< HEAD
 dependencies = [
     { name = "catkin-pkg" },
     { name = "colcon-common-extensions" },
@@ -969,3 +975,5 @@ sdist = { url = "https://files.pythonhosted.org/packages/7a/29/6a1391d31cd00ff9e
 wheels = [
     { url = "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl", hash = "sha256:0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec", size = 348210, upload-time = "2026-10-28T09:57:07.276Z" },
 ]
+=======
+>>>>>>> dcc815382e866044b1e4f6c52bddf2e8dd0c1d84
