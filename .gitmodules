@@ -1,0 +1,3 @@
+[submodule "src/bitty_description"]
+	path = src/bitty_description
+	url = git@github.com:lopatoj/bitty_description.git

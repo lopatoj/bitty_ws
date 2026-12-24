@@ -1,0 +1,18 @@
+#:schema https://json.schemastore.org/pyproject.json
+[project]
+name = "bitty_ws"
+version = "0.1.0"
+description = "A ROS 2 workspace for a small robot named Bitty"
+authors = [{ name = "Justin Lopato", email = "justin@lopa.to" }]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "catkin-pkg>=1.1.1",
+    "colcon-common-extensions>=0.3.0",
+    "colcon-mixin>=0.3.2",
+    "empy>=4.2.1",
+    "jsonschema>=4.26.0",
+    "lark-parser>=0.12.0",
+    "openocd>=0.6.0",
+    "pyelftools>=0.33",
+]
